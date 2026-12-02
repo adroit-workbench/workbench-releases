@@ -1,0 +1,3 @@
+b3f640c40d3223df61775f1ef3b7fdf7625813641cec1eb8cd562c81df11d360  Workbench-0.20.36-macOS-universal.zip
+457514b0e4aee4b8ca635a60f705b3fbba4744daad80d84eb36f330147944f2e  Workbench-0.20.36-Obsidian-plugin.zip
+0b8e7b76866855067a934296e97acbc063f56604ca0760729e332021bfe4237f  Workbench-0.20.36-Windows-x64-Setup.exe
