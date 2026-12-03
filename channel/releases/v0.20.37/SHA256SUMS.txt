@@ -1,0 +1,3 @@
+a7a72ac00a9a7b1f0e57f4ba0d47033945b02ae407846a8d105493b6c229d1ea  Workbench-0.20.37-macOS-universal.zip
+3c7912980f701442cc63e5049bc473d7fb036efad5674128d928bccb2d985b62  Workbench-0.20.37-Obsidian-plugin.zip
+a90193445fed661576f114244db823c6bca61e5a6ec03c3b2725267aee6f648f  Workbench-0.20.37-Windows-x64-Setup.exe
