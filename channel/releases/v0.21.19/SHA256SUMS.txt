@@ -1,0 +1,3 @@
+f1849a198bfaf4ba16525f80e62ebc1332a3bac0214948dcf8dd916668b7a6ce  Workbench-0.21.19-macOS-universal.zip
+e78e15d703a11b231edbda2034ddf3d5359894073d0af78a6dc496a6332e8060  Workbench-0.21.19-Obsidian-plugin.zip
+310f6686836b452c15b74cf5165d085256577a3ce15ec4e5a0b05db55df0fd72  Workbench-0.21.19-Windows-x64-Setup.exe
